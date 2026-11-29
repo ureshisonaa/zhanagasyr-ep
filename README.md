@@ -1176,3 +1176,7 @@ React Query + React Hook Form/Zod. `Dashboard` (`/`) пока намеренно
 - Frontend никогда не обращается к БД, Google Drive или OpenAI напрямую — только через
   Backend REST API;
 - никаких секретов в репозитории — только через переменные окружения.
+
+## Copyright
+
+© 2026 Bauyrzhan Tokitayev ([@ureshisonaa](https://github.com/ureshisonaa)). See [COPYRIGHT.md](COPYRIGHT.md) for scope and third-party notices.
